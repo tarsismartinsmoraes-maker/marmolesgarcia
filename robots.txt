@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://www.marmolesgarcia.mx/sitemap.xml
+Sitemap: https://marmolesgarcia.netlify.app/sitemap.xml
