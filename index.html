@@ -195,7 +195,7 @@ dialog.lb::backdrop{background:rgba(16,17,19,.92)}
 @media(min-width:900px){.about{grid-template-columns:1fr 1fr;gap:72px}}
 .about .im{border-radius:var(--r);overflow:hidden;position:relative}
 .about .im::after{content:"";position:absolute;inset:14px;border:1px solid rgba(255,255,255,.7);border-radius:6px;pointer-events:none}
-.about .im img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.about .im img{width:100%;aspect-ratio:4/3;max-height:300px;object-fit:cover;object-position:50% 35%}
 @media(min-width:900px){.about .im img{aspect-ratio:1/1;max-height:540px;object-position:50% 30%}}
 .firma{margin-top:26px;padding-top:20px;border-top:1px solid var(--line)}
 .firma strong{font-family:var(--serif);font-size:1.4rem;display:block}
